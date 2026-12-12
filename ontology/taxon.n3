@@ -1,0 +1,16 @@
+@prefix eco: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix ocs: <https://webizen.au/ontology/ocs#> .
+
+<https://ecopunk.org/entity/cosmos/celestial-jupiter> a eco:NaturalEmbodiment ;
+    dct:title "Celestial Jupiter (JPL 599)" ;
+    ocs:epistemicClass "Empirical" ;
+    eco:adultHeightM "1.87"^^xsd:decimal ;
+    eco:canopyWidthM "2.0"^^xsd:decimal ;
+    eco:groundContact "y_0" ;
+    eco:nonViolent true ;
+    eco:hasSocket <https://ecopunk.org/entity/cosmos/celestial-jupiter#socket_observe> ;
+    eco:hasSocket <https://ecopunk.org/entity/cosmos/celestial-jupiter#socket_ecological_couple> .
+@prefix cosmos: <https://ecopunk.org/ontology/cosmos#> .
+<https://ecopunk.org/entity/cosmos/celestial-jupiter> cosmos:jplNaifId 599 ; cosmos:meanRadiusKm "69911.0"^^xsd:decimal ; cosmos:obliquityDeg "3.13"^^xsd:decimal .
